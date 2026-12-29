@@ -1,0 +1,19 @@
+{
+  "name": "centigrade-to-fahrenheit",
+  "version": "1.0.0",
+  "description": "Precision web application to convert temperatures between Centigrade (°C) and Fahrenheit (°F).",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve ."
+  },
+  "keywords": [
+    "temperature",
+    "converter",
+    "centigrade",
+    "celsius",
+    "fahrenheit",
+    "web-app"
+  ],
+  "license": "MIT"
+}
